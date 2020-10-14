@@ -14,8 +14,10 @@ This TR-Switch (Transmit/Receive-Switch) is intended to be used in low-field MRI
 
 
 # Function Overview
+TODO
 
 # Connections
+TODO
 
 # Measured Performance
 | Parameter | Value  |         
@@ -47,5 +49,7 @@ tx to rx isolation measurement
 | current consumption | - | 0.5 A |
 
 # Parts list
+TODO
 
 # Assembly Instructions
+TODO
