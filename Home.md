@@ -38,6 +38,7 @@ tx to rx switch time measurement
 ## noise figure measurement
 The noise figure has been calculated as johnson noise + gain - "measured noise" = -174 dBm/Hz + 48.8 dB + 122.36 dBm/Hz
 ![image5](https://raw.githubusercontent.com/menkueclab/TR-switch/master/measurements/v1.2%20noise%20floor%20rx-mode%20double%20pha13%20input%20open.png)
+noise floor of the instrument
 ![image6](https://raw.githubusercontent.com/menkueclab/TR-switch/master/measurements/ZNL%20noise%20floor%20input%20open.png)
 ## tx to rx isolation measurement
 ![image1](https://raw.githubusercontent.com/menkueclab/TR-switch/master/measurements/v1.2%20S21%20tx-rx%20tx-mode.png)
