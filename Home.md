@@ -40,6 +40,11 @@ tx to rx isolation measurement
 
 
 # Maximum ratings
+| value | minimum | maximum |
+| ------------- |:-------------| :-------------|
+| supply voltage | 13 V | 20 V |
+| tx-gate high | 3.3 V | 5 V |
+| current consumption | - | 0.5 A |
 
 # Parts list
 
