@@ -21,6 +21,7 @@ This TR-Switch (Transmit/Receive-Switch) is intended to be used in low-field MRI
 ![image3](https://raw.githubusercontent.com/menkueclab/TR-switch/master/measurements/v1.2%20S21%20coil-rx%20rx-mode%20double%20pha13%201dB%20comp.png)
 ![image4](https://raw.githubusercontent.com/menkueclab/TR-switch/master/measurements/v1.1%20tx%20to%20rx%20transition.jpg)
 ![image5](https://raw.githubusercontent.com/menkueclab/TR-switch/master/measurements/v1.2%20noise%20floor%20rx-mode%20double%20pha13%20input%20open.png)
+![image6](https://raw.githubusercontent.com/menkueclab/TR-switch/master/ZNL%20noise%20floor%20input%20open.png)
 
 # Maximum ratings
 
