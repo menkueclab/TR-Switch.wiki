@@ -18,12 +18,26 @@ This TR-Switch (Transmit/Receive-Switch) is intended to be used in low-field MRI
 # Connections
 
 # Measured Performance
-![image1](https://raw.githubusercontent.com/menkueclab/TR-switch/master/measurements/v1.2%20S21%20tx-coil%20tx-mode.png)
+| Parameter | Value  |         
+| :------------- |:-------------|
+| tx to rx switch time | 60 microseconds |
+| coil to rx gain | 48.8 dB |
+| tx to rx isolation | -41.5 dB |
+| 1dB compression coil input | -36.5 dBm |
+| coil to rx insertion loss | -0.3 dBm |
+
+coil to rx gain measurement
 ![image2](https://raw.githubusercontent.com/menkueclab/TR-switch/master/measurements/v1.2%20S21%20coil-rx%20rx-mode%20double%20pha13.png)
+1dB compression point measurement
 ![image3](https://raw.githubusercontent.com/menkueclab/TR-switch/master/measurements/v1.2%20S21%20coil-rx%20rx-mode%20double%20pha13%201dB%20comp.png)
+tx to rx switch time measurement
 ![image4](https://raw.githubusercontent.com/menkueclab/TR-switch/master/measurements/v1.1%20tx%20to%20rx%20transition.jpg)
+noise figure measurement
 ![image5](https://raw.githubusercontent.com/menkueclab/TR-switch/master/measurements/v1.2%20noise%20floor%20rx-mode%20double%20pha13%20input%20open.png)
 ![image6](https://raw.githubusercontent.com/menkueclab/TR-switch/master/ZNL%20noise%20floor%20input%20open.png)
+tx to rx isolation measurement
+![image1](https://raw.githubusercontent.com/menkueclab/TR-switch/master/measurements/v1.2%20S21%20tx-rx%20tx-mode.png)
+
 
 # Maximum ratings
 
