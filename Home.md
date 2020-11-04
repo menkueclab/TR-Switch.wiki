@@ -52,18 +52,18 @@ noise floor of the instrument
 | current consumption | - | 0.5 A |
 
 # Parts list
-| quantity | part type | manufacturer part name | digikey part id |
+| quantity | part type | manufacturer part name | mouser part id |
 | ------------- |:-------------| :-------------| :-------------|
-| 1 | OPAmp| OPA551UA/2K5 | x |
-| 1 | Diode | BAT54GWX | x |
-| 2 | Diode | BAV99 | x |
-| 2 | PIN Diode | MA4P7001F-1072T | x |
-| 2 | Capacitor 0204 0.47uF | C0510X5R1A474M030BC | x |
-| 2 | Capacitor 0402 1.5pF | GRM1555C1H1R5WA01D | x |
-| 2 | Inductor 15uH | LQH32DN150K53L | x |
-| 2 | Inductor 5.1nH | 0603CS-5N1XJLU| x |
-| 3 | SMA Connector | 1-1478979-0 | x |
-| 3 | Heatsink | ATS-PCB1001 | x |
+| 1 | OPAmp| OPA551UA/2K5 | 595-OPA551UA/2K5 |
+| 1 | Diode | BAT54GWX | 841-BAT54GWX |
+| 2 | Diode | BAV99 | 583-BAV99 |
+| 2 | PIN Diode | MA4P7001F-1072T | 937-MA4P7001F-1072-T |
+| 2 | Capacitor 0204 0.47uF | C0510X5R1A474M030BC | 810-C0510X5R1A474MAC |
+| 2 | Capacitor 0402 1.5pF | GRM1555C1H1R5WA01D | 81-GRM1555C1H1R5WA1D |
+| 2 | Inductor 15uH | LQH32DN150K53L | 81-LQH32DN150K53L |
+| 2 | Inductor 5.1nH | 0603CS-5N1XJLU| 994-0603CS-5N1XJLU |
+| 3 | SMA Connector | 1-1478979-0 | 571-1-1478979-0 |
+| 3 | Heatsink | ATS-PCB1001 | 984-ATS-PCB1001 |
 
 
 # Assembly Instructions
