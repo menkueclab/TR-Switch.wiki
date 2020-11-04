@@ -52,7 +52,17 @@ noise floor of the instrument
 | current consumption | - | 0.5 A |
 
 # Parts list
-TODO
+| quantity | part type | manufacturer part name | digikey part id |
+| ------------- |:-------------| :-------------| :-------------|
+| 1 | OPAmp| OPA551UA/2K5 | x |
+| 1 | Diode | BAT54GWX | x |
+| 2 | Diode | BAV99 | x |
+| 2 | Diode | MA4P7001F-1072T | x |
+| 2 | Capacitor| C0510X5R1A474M030BC | x |
+| 2 | Capacitor 0402 1.5 pF | GRM1555C1H1R5WA01D | x |
+| 2 | Inductor 15uH | LQH32DN150K53L | x |
+
+
 
 # Assembly Instructions
 TODO
