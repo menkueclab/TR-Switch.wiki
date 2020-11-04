@@ -61,6 +61,8 @@ noise floor of the instrument
 | 2 | Capacitor| C0510X5R1A474M030BC | x |
 | 2 | Capacitor 0402 1.5 pF | GRM1555C1H1R5WA01D | x |
 | 2 | Inductor 15uH | LQH32DN150K53L | x |
+| 3 | SMA Connector | 1-1478979-0 | x |
+
 
 
 
