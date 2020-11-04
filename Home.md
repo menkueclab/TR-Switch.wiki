@@ -55,6 +55,9 @@ noise floor of the instrument
 | quantity | part type | manufacturer part name | mouser part id |
 | ------------- |:-------------| :-------------| :-------------|
 | 1 | OPAmp| OPA551UA/2K5 | 595-OPA551UA/2K5 |
+| 1 | LDO 12V | L7812ABV-DG | 511-L7812ABV-DG |
+| 1 | LDO var. | LM317T | 511-LM317T |
+| 1 | LDO var. | LM337T/NOPB | 926-LM337T/NOPB |
 | 1 | Diode | BAT54GWX | 841-BAT54GWX |
 | 2 | Diode | BAV99 | 583-BAV99 |
 | 2 | PIN Diode | MA4P7001F-1072T | 937-MA4P7001F-1072-T |
