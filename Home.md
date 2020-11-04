@@ -61,6 +61,7 @@ noise floor of the instrument
 | 2 | Capacitor 0204 0.47uF | C0510X5R1A474M030BC | 810-C0510X5R1A474MAC |
 | 2 | Capacitor 0402 1.5pF | GRM1555C1H1R5WA01D | 81-GRM1555C1H1R5WA1D |
 | 2 | Inductor 15uH | LQH32DN150K53L | 81-LQH32DN150K53L |
+| 2 | Inductor 2.2uH | x | x |
 | 2 | Inductor 5.1nH | 0603CS-5N1XJLU| 994-0603CS-5N1XJLU |
 | 3 | SMA Connector | 1-1478979-0 | 571-1-1478979-0 |
 | 3 | Heatsink | ATS-PCB1001 | 984-ATS-PCB1001 |
