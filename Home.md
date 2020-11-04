@@ -59,14 +59,11 @@ noise floor of the instrument
 | 2 | Diode | BAV99 | x |
 | 2 | PIN Diode | MA4P7001F-1072T | x |
 | 2 | Capacitor| C0510X5R1A474M030BC | x |
-| 2 | Capacitor 0402 1.5 pF | GRM1555C1H1R5WA01D | x |
+| 2 | Capacitor 0402 1.5pF | GRM1555C1H1R5WA01D | x |
 | 2 | Inductor 15uH | LQH32DN150K53L | x |
+| 2 | Inductor 5.1nH | 0603CS-5N1XJLU| x |
 | 3 | SMA Connector | 1-1478979-0 | x |
 | 3 | Heatsink | ATS-PCB1001 | x |
-
-
-
-
 
 
 # Assembly Instructions
