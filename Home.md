@@ -66,6 +66,7 @@ noise floor of the instrument
 | 2 | Inductor 5.1nH | 0603CS-5N1XJLU| 994-0603CS-5N1XJLU |
 | 3 | SMA Connector | 1-1478979-0 | 571-1-1478979-0 |
 | 3 | Heatsink | ATS-PCB1001 | 984-ATS-PCB1001 |
+| 1m | Enameled copper wire 1mm diameter| x | x |
 
 
 # Assembly Instructions
