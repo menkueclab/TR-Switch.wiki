@@ -16,7 +16,7 @@ This TR-Switch (Transmit/Receive-Switch) is intended to be used in low-field MRI
 # Function Overview
 TODO
 
-# Connections
+# Connections and Jumpers
 TODO
 
 # Measured Performance
