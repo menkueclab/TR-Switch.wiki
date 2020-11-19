@@ -72,7 +72,6 @@ noise floor of the instrument
 | 1m | Enameled copper wire 1mm diameter| x | x |
 
 [BOM File with mouser links](https://github.com/menkueclab/TR-Switch/blob/master/parts/TR-Switch.csv)
-
 [Example Mouser cart](https://github.com/menkueclab/TR-Switch/blob/master/parts/Warenkorb_Nov06_0358.xls)
 
 
