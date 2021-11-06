@@ -60,7 +60,7 @@ noise floor of the instrument
 | 1 | LDO var. | LM337T/NOPB | 926-LM337T/NOPB |
 | 1 | Diode | BAT54GWX | 841-BAT54GWX |
 | 2 | Diode | BAV99 | 583-BAV99 |
-| 2 | PIN Diode | MA4P7001F-1072T | 937-MA4P7001F-1072-T |
+| 2 | PIN Diode (*) | MA4P7001F-1072T | 937-MA4P7001F-1072-T |
 | 2 | Reference Diode 2.5V | LM4040C25FTA | 522-LM4040C25FTA |
 | 2 | Capacitor 0204 0.47uF | C0510X5R1A474M030BC | 810-C0510X5R1A474MAC |
 | 2 | Capacitor 0402 1.5pF | GRM1555C1H1R5WA01D | 81-GRM1555C1H1R5WA1D |
@@ -74,7 +74,7 @@ noise floor of the instrument
 [BOM File with mouser links](https://github.com/menkueclab/TR-Switch/blob/master/parts/TR-Switch.csv)
 [Example Mouser cart](https://github.com/menkueclab/TR-Switch/blob/master/parts/Warenkorb_Nov06_0358.xls)
 
-For frequencies lower than 10 MHz, a PIN diode with a longer carrier lifetime should be used, ie [MA4P4001F-1091T](https://www.mouser.de/ProductDetail/MACOM/MA4P4001F-1091T?qs=%2Fha2pyFaduiZMApmfg1D7YUCDttoFGSlORtrocvIb%252Bp%252BKGUvCom7tQ%3D%3D)
+(*) For frequencies lower than 10 MHz, a PIN diode with a longer carrier lifetime should be used, ie [MA4P4001F-1091T](https://www.mouser.de/ProductDetail/MACOM/MA4P4001F-1091T?qs=%2Fha2pyFaduiZMApmfg1D7YUCDttoFGSlORtrocvIb%252Bp%252BKGUvCom7tQ%3D%3D)
 
 
 # Assembly Instructions
