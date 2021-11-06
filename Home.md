@@ -74,7 +74,7 @@ noise floor of the instrument
 [BOM File with mouser links](https://github.com/menkueclab/TR-Switch/blob/master/parts/TR-Switch.csv)
 [Example Mouser cart](https://github.com/menkueclab/TR-Switch/blob/master/parts/Warenkorb_Nov06_0358.xls)
 
-For frequencies lower than 10 MHz, a PIN diode with a longer carrier lifetime should be used, ie https://www.mouser.de/ProductDetail/MACOM/MA4P4001F-1091T
+For frequencies lower than 10 MHz, a PIN diode with a longer carrier lifetime should be used, ie [MA4P4001F-1091T](https://www.mouser.de/ProductDetail/MACOM/MA4P4001F-1091T?qs=%2Fha2pyFaduiZMApmfg1D7YUCDttoFGSlORtrocvIb%252Bp%252BKGUvCom7tQ%3D%3D)
 
 
 # Assembly Instructions
